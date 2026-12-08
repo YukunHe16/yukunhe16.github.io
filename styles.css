@@ -156,6 +156,7 @@ main a:hover { color: white; text-decoration-color: #cadcf5b3; }
 .external-arrow { font-size: .8em; color: #a5bddc; display: inline-block; margin-left: 3px; }
 .publication .authors { margin-top: 9px; font-size: 11px; line-height: 1.7; color: var(--muted); }
 .publication > p:last-child { margin-top: 11px; font-size: 13px; line-height: 1.8; }
+.publication + .publication { margin-top: 28px; }
 .entry-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; }
 .entry-heading h3 { font-size: 15px; line-height: 1.6; font-weight: 500; color: #e3ebf6; }
 .team { color: var(--muted); font-weight: 400; font-size: 12px; margin-left: 5px; }
